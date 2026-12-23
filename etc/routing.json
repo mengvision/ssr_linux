@@ -1,0 +1,8 @@
+{
+    "bypass_china": true,
+    "direct_cn_tld": true,
+    "dns_server": "8.8.8.8",
+    "dns_cache_ttl": 300,
+    "whitelist_file": "etc/direct-list.txt",
+    "china_cidr_file": "etc/china-cidr.txt"
+}

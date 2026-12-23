@@ -1,0 +1,15 @@
+# 本地 SSR 节点配置（含服务器和密码，禁止提交）
+etc/config.json
+
+# 运行时日志与 pid
+run/
+*.log
+*.pid
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 本地编译产物
+src/build/
+src/build-*/
